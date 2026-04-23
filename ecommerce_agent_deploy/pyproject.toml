@@ -1,0 +1,15 @@
+[project]
+name = "ecommerce-agent-deploy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bedrock-agentcore>=1.6.1",
+    "mcp>=1.27.0",
+    "nest-asyncio>=1.6.0",
+    "playwright>=1.58.0",
+    "requests>=2.33.1",
+    "strands-agents>=1.35.0",
+    "strands-agents-tools>=0.4.1",
+]

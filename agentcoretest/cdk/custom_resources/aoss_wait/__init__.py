@@ -1,0 +1,1 @@
+# AOSS wait custom resource
